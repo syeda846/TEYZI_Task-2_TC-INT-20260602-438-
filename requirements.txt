@@ -1,0 +1,32 @@
+# PDF Parsing
+pymupdf
+
+# NLP & Info Extraction
+spacy
+
+# Sentence Embeddings & Semantic Matching
+sentence-transformers
+
+# Vector Database
+chromadb
+
+# API Backend
+fastapi
+uvicorn
+python-multipart
+
+# Data Handling
+pandas
+numpy
+
+# LLM Integration (Claude API)
+anthropic
+
+# Frontend Dashboard
+streamlit
+
+# Utilities
+python-dotenv
+
+#Groq Library
+groq
