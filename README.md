@@ -1,10 +1,10 @@
-# TalentShift — AI-Powered Resume Screening Engine 🚀
+# TalentShift — AI-Powered Resume Screening Engine 
 
 An intelligent, full-stack recruitment screening automation system built during my AI Internship at Teyzix Core. The system parses PDF resumes, extracts core entity data, and maps them semantically against specific target Job Descriptions (JDs) using high-performance vector operations and LLM evaluation analytics.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 * **Frontend UI:** Streamlit (Custom Engineered Premium Dark Dashboard)
 * **Vector Database:** ChromaDB (For persistent structured metadata storage and automated historical session lookups)
@@ -13,7 +13,7 @@ An intelligent, full-stack recruitment screening automation system built during 
 
 ---
 
-## 🔥 Key Features
+##  Key Features
 
 * **Atomic Multi-File Processing:** Seamlessly handles multiple candidate resumes concurrently without pipeline blockages or tracking collisions.
 * **Semantic Ranking Matrix:** Evaluates specific alignment metrics to output highly accurate matching scores ($0\%$ to $100\%$) rather than rigid keyword matching.
@@ -23,7 +23,7 @@ An intelligent, full-stack recruitment screening automation system built during 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ├── backend/
